@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+body{
+	 font-family: "Lato", sans-serif;
+	 background-color: #7CA2AC;
+   padding: 40px 0;
+	 margin: 0;
+}
+
+#wrapper{
+  width: 80%;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  padding-bottom: 20px;
+}
+header{
+	text-align: center;
+  background: linear-gradient(180deg,rgba(41, 90, 101, 1) 0%, rgba(210, 234, 232, 1) 100%);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+    font-family: "Noto Serif", serif;
+    font-size: 4em;
+ }
+h2{
+  color: #A2C2C1;
+  font-size: 2.5em;
+}
+h3{
+  color: #A2C2C1;
+  text-align: center;
+}
+hr{
+  height: 4px;
+  background-color: #396A72;
+  border: none;
+}
+.home-hero{
+  background-image: url(images/watercolor.jpg);
+  height: 300px;
+  background-size:cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-hero h1{
+  text-align: center;
+  color: #FFFFFF;
+  text-shadow: 2px 2px 2px black;
+  margin: 0;
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 100%;
+}
+.home-photo{
+  float: right;
+  max-width: 40%;
+  height: auto;
+  margin: 30px;
+  box-shadow: 5px 5px 27px 6px rgba(73, 91, 97, 0.39);
+  border-radius: 5px;
+}
+/* Website links except the nav*/
+a:link{
+        color:#87ACB7;
+}
+a:visited{
+        color: #295A65;
+}
+a:hover{
+        color: #D2EAE8;
+}
+a:active{
+        color: #495B61;
+}
+nav{
+  text-align: center;
+  background: linear-gradient(180deg,rgba(210, 234, 232, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  border-top: 3px solid black;
+  border-bottom: 3px solid black;
+}
+nav ul{
+  list-style-type: none;
+  padding: 0;
+  margin: 8px 0;
+}
+nav li{
+  display: inline;
+  padding: 10px;
+}
+nav a{
+  text-decoration: none;
+}
+nav a:link{
+  color: #87ACB7;
+}
+nav a:visited{
+  color: #87ACB7;
+}
+nav a:hover{
+  color: white;
+}
+nav a:active{
+  color: #495B61;
+}
+main{
+	max-width: 1000px;
+	margin: 20px auto;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+/*Footer*/
+footer{
+  border-top: black 3px solid;
+	text-align:center;
+}
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+    font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+  h1{
+    font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+  h1{
+    font-size: 1.5em;
+  }
+}
